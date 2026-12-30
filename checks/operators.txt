@@ -1,0 +1,8 @@
+third moment sign -1 absolute correction sum 243/143000
+kernel 4 4 fold gap 137183917/3906250000 trace five 518976216543/488281250000
+third moment sign 1 absolute correction sum 68/3575
+kernel 4 4 fold gap 8855407/244140625 trace five 259714381041/244140625000
+kernel 5 5 fold gap 0 trace five 15625
+kernel 2 4 fold gap 0 trace five 1
+kernel 2 4 fold gap 1/2 trace five 205/32
+operator checks passed

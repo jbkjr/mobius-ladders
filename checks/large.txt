@@ -1,0 +1,8 @@
+seventh charge 3/2 4 (5, 4)
+seventh charge 2 6 (5, 4)
+seventh charge 5 18 (9, 6)
+higher odd powers PASS
+T3 lower (9, 8)
+T3 upper (6, 5)
+ratio (5, 4)
+same certificate at cap 5.1 fails as expected

@@ -1,0 +1,2 @@
+exact boxes 29951 certified leaves 14921 outside leaves 55 max depth 31
+coefficient 1/100 PASS
